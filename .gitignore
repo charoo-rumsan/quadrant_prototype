@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Qdrant / database files (if local)
+*.db
+*.sqlite
+*.sqlite3
+
+# dotenv / config files with secrets
+.env
+
+# Distribution / build
+build/
+dist/
+*.egg-info/
+
+# Others
+__pycache__/
+*.cache
